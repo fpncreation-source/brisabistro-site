@@ -1,0 +1,15 @@
+{
+  "name": "Brisa Bistrô",
+  "short_name": "Brisa Bistrô",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#3C2C27",
+  "theme_color": "#3C2C27",
+  "icons": [
+    {
+      "src": "/assets/img/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    }
+  ]
+}
